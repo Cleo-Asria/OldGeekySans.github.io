@@ -1,7 +1,7 @@
 {
   "username":"CheekySans",
   "bio":"Hi my name is CheekySans this is a Cheeky",
-  "posturl":"https://geekysans.github.io/posts",
+  "posturl":"https://cleo-asria.github.io/OldGeekySans.github.io/posts",
   "postbatchs":"1",
-  "friends":[{ "userlink":"https://geekysans.github.io/friend0.json", "bulletin":"https://geekysans.github.io/bulletinBeekySans0.json" }, { "userlink":"https://geekysans.github.io/socialfeed.json", "bulletin":"https://geekysans.github.io/bulletinGeekySans0.json" }]
+  "friends":[{ "userlink":"https://cleo-asria.github.io/OldGeekySans.github.io/friend0.json", "bulletin":"https://cleo-asria.github.io/OldGeekySans.github.io/bulletinBeekySans0.json" }, { "userlink":"https://cleo-asria.github.io/OldGeekySans.github.io/socialfeed.json", "bulletin":"https://cleo-asria.github.io/OldGeekySans.github.io/bulletinGeekySans0.json" }]
 }
