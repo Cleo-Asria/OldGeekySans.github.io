@@ -1,8 +1,8 @@
 {
   "username":"GeekySans",
   "bio":"This is still in development and these people are not my real friends.",
-  "posturl":"https://geekysans.github.io/posts",
+  "posturl":"https://cleo-asria.github.io/OldGeekySans.github.io/posts",
   "postbatchs":"1",
   "bulletinbatchs":"1",
-  "friends":[{ "userlink":"https://geekysans.github.io/friend0.json", "bulletin":"https://geekysans.github.io/bulletin0.json"}, { "userlink":"https://geekysans.github.io/friend1.json", "bulletin":"https://geekysans.github.io/bulletin1.json"}]
+  "friends":[{ "userlink":"https://cleo-asria.github.io/OldGeekySans.github.io/friend0.json", "bulletin":"https://cleo-asria.github.io/OldGeekySans.github.io/bulletin0.json"}, { "userlink":"https://cleo-asria.github.io/OldGeekySans.github.io/friend1.json", "bulletin":"https://cleo-asria.github.io/OldGeekySans.github.io/bulletin1.json"}]
 }
